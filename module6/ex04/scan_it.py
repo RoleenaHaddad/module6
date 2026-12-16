@@ -5,10 +5,8 @@ import re
 if len(sys.argv) != 3:
     print("none")
 else:
-    keyword = sys.argv[1]
-    text = sys.argv[2]
-    matches = re.findall(re.escape(keyword), text)
-    if len(matches) == 0:
+    matches = re.findall(re.escape(sys.argv[1]), sys.argv[2])
+    if !matches:
         print("none")
     else:
         print(len(matches))
